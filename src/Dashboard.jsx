@@ -169,7 +169,7 @@ Ordénalas por prioridad y explícamelas brevemente.
           <ul className="space-y-2">
             <li><button onClick={() => navigate("/datos-financieros")} className="w-full border px-3 py-1 rounded hover:bg-gray-100">Actualizar mis datos financieros</button></li>
             <li><button onClick={generarRecomendacion} className="w-full border px-3 py-1 rounded hover:bg-gray-100">Obtener nueva recomendación</button></li>
-            <li><button className="w-full border px-3 py-1 rounded hover:bg-gray-100">Comparar tasas del mercado</button></li>
+            <li><button onClick={() => navigate("/comparar-tasas")} className="w-full border px-3 py-1 rounded hover:bg-gray-100">Comparar tasas del mercado</button></li>
           </ul>
           {totalDeudas > 0 && (
             <div className="mt-4 text-sm text-orange-700 bg-orange-100 p-2 rounded">
